@@ -30,7 +30,7 @@ serde = { version = "1.0.219", features = ["derive"] }
 udev = { version = "0.9.3", features = ["send", "sync"] }
 
 [target.'cfg(target_arch = "x86_64")'.dependencies]
-libryzenadj = { git = "https://gitlab.com/shadowapex/libryzenadj-rs.git" }
+libryzenadj = { git = "https://github.com/samueldr-wip/wip-libryzenadj-rs", branch = "wip/ryzenadj-pre-0.18"}
 
 [profile.release]
 debug = false

@@ -642,13 +642,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fc2f4eb4bc735547cfed7c0a4922cbd04a4655978c09b54f1f7b228750664c34"
 dependencies = [
  "cfg-if",
- "windows-targets 0.52.6",
+ "windows-targets 0.48.5",
 ]
 
 [[package]]
 name = "libryzenadj"
-version = "0.15.0"
-source = "git+https://gitlab.com/shadowapex/libryzenadj-rs.git#f672540499dacc585c009149c7c5b036720c110e"
+version = "0.18.0-pre"
+source = "git+https://github.com/samueldr-wip/wip-libryzenadj-rs?branch=wip%2Fryzenadj-pre-0.18#3a76b941432adaa1205f31c1feb7a65c1dc83738"
 dependencies = [
  "errno",
  "libryzenadj-sys",
@@ -658,8 +658,8 @@ dependencies = [
 
 [[package]]
 name = "libryzenadj-sys"
-version = "0.15.0"
-source = "git+https://gitlab.com/shadowapex/libryzenadj-rs.git#f672540499dacc585c009149c7c5b036720c110e"
+version = "0.18.0-pre"
+source = "git+https://github.com/samueldr-wip/wip-libryzenadj-rs?branch=wip%2Fryzenadj-pre-0.18#3a76b941432adaa1205f31c1feb7a65c1dc83738"
 dependencies = [
  "bindgen",
  "cmake",
